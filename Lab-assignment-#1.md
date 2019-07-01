@@ -125,6 +125,85 @@ Creating instances:
 
 _Create Multiple Regression by choosing a dataset of your choice (again before evaluating, clean the data set with the EDA learned in the class). Evaluate the model using RMSE and R2 and also report if you saw any improvement before and after the EDA._
 
+The dataset I have choosen is part of `sklearn.datasets.load_diabetes`
+
+**Dataset link:** [https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_diabetes.html#sklearn.datasets.load_diabetes](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_diabetes.html#sklearn.datasets.load_diabetes)
+
+**Python code:**
+
+Importing the necessary libraries:
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_code1.PNG)
+
+Creating the features and the target:
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_code2.PNG)
+
+So, there is no null value.
+
+* encoding the categorical features From the result above, we do not have to encode any data in this dataset to numeric.
+
+* removing the features not correlated to the target class
+
+The first five features are the most positively correlated with target and the next five are the most negatively correlated.
+
+Correlating the features:
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_code4.PNG)
+
+**Output:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_output5.PNG)
+
+* Based on this result, the festures bmi, s5, bp, s4, s6, s3 should be considered more (cause their socre is more than 0.3)
+
+Pivot table for the for the s1, age, s2, sex. Because we are still thinking whether keep them in to the model.
+
+Creating the pivot plots:
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_code5.PNG)
+
+**Output of pivot plots:**
+s1
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_output1.PNG)
+
+age
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_output2.PNG)
+
+s2
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_output3.PNG)
+
+From the plots, these features are not correlated with target, so we should take them out of the dataset.
+
+Splitting the data in terms of train and split:
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_code3.PNG)
+
+Fitting the model and calculating the scores:
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_code6.PNG)
+
+**Output before eliminating the features:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_output7.PNG)
+
+**Output after eliminating the features:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_output6.PNG)
+
+We can observe a slight increase in the score as because we are eliminating the data that are less correlated to the target variable.
+
+**Program 5:**
+
+_Pick any dataset from the dataset sheet in the class sheet or online which includes both numeric and non-numeric features_
+
+_a. Perform exploratory data analysis on the data set (like Handling null values, removing the features not correlated to the target class, encoding the categorical features, ...)_
+
+_b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set and report which classifier gives better result._
+
 **Dataset:** Car Evaluation Data Set from UC Irvine Machine Learning Repository
 
 **Dataset Link:** [http://archive.ics.uci.edu/ml/datasets/Car+Evaluation ](http://archive.ics.uci.edu/ml/datasets/Car+Evaluation )
@@ -149,14 +228,61 @@ _Create Multiple Regression by choosing a dataset of your choice (again before e
 
 **Python code:**
 
-Importing the necessary libraries:
+Importing required libraries
 
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_code1.PNG)
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code1.PNG)
 
-Creating the features and the target:
+Label encoder:
 
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_code2.PNG)
+So, there is non-null value in the dataset need to be handle.
 
-Correlating the features:
+* encoding the categorical features There is all object type data in dataset, even for doors and person, which are already numbers in dataset.
+* So, I transform them into numeric features. 
+* Based on the dataset features, I assign the number to them like:
+number 0,1,2,3 to low, med, high, v-high in feature buying 
+number 0,1,2,3 to low, med, high, v-high in feature maint 
+number 6 to 5-more in feature doors 
+number 6 to more in feature persons 
+number 0,1,2 to small, med, big in feature lug_boot 
+number 0,1,2 to low, med, high in feature safety 
+And target
+number 0,1,2,3 to unacc, acc, good, vgood in feature class value 
 
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_code4.PNG)
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code2.PNG)
+
+Correlation:
+
+* removing the features not correlated to the target class
+* In this part, I calculated the correlation betweem each feature and target.(numeric data)
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code3.PNG)
+
+**Output plots of correlating features:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output1.PNG)
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output1.PNG)
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output1.PNG)
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output1.PNG)
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output1.PNG)
+
+Creating features and target variable:
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code4.PNG)
+
+Gaussian NB Model:
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code5.PNG)
+
+SVM Model:
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code6.PNG)
+
+KNN Model:
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code7.PNG)
+
+
+
+
+
+
