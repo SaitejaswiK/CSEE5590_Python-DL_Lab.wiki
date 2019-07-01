@@ -155,7 +155,7 @@ Correlating the features:
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program4_output5.PNG)
 
-* Based on this result, the festures bmi, s5, bp, s4, s6, s3 should be considered more (cause their socre is more than 0.3)
+* Based on this result, the festures bmi, s5, bp, s4, s6, s3 should be considered more (cause their score is more than 0.3)
 
 Pivot table for the for the s1, age, s2, sex. Because we are still thinking whether keep them in to the model.
 
@@ -228,11 +228,15 @@ _b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on th
 
 **Python code:**
 
-Importing required libraries
+**Importing required libraries**
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code1.PNG)
 
-Label encoder:
+**Output:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output7.PNG)
+
+**Label encoder:**
 
 So, there is non-null value in the dataset need to be handle.
 
@@ -250,7 +254,7 @@ number 0,1,2,3 to unacc, acc, good, vgood in feature class value
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code2.PNG)
 
-Correlation:
+**Correlation:**
 
 * removing the features not correlated to the target class
 * In this part, I calculated the correlation betweem each feature and target.(numeric data)
@@ -260,26 +264,33 @@ Correlation:
 **Output plots of correlating features:**
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output1.PNG)
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output1.PNG)
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output1.PNG)
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output1.PNG)
-![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output1.PNG)
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output2.PNG)
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output3.PNG)
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output4.PNG)
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output5.PNG)
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output6.PNG)
 
-Creating features and target variable:
+**Creating features and target variable:**
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code4.PNG)
 
-Gaussian NB Model:
+**Gaussian NB Model:**
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code5.PNG)
 
-SVM Model:
+**SVM Model:**
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code6.PNG)
 
-KNN Model:
+**KNN Model**:
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_code7.PNG)
+
+**Output scores of all the models:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program5_output8.PNG)
+
+From the result, we can see that the SVM model is the best with highest accuracy for both training dataset and testing dataset!
 
 
 
