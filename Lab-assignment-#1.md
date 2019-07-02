@@ -292,6 +292,56 @@ number 0,1,2,3 to unacc, acc, good, vgood in feature class value
 
 From the result, we can see that the SVM model is the best with highest accuracy for both training dataset and testing dataset!
 
+**Program 6:**
+
+_Choose any dataset of your choice. Apply K-means on the dataset and visualize the clusters using matplotlib or seaborn._
+
+_a. Report which K is the best using the elbow method._
+
+_b. Evaluate with silhouette score or other scores relevant for unsupervised approaches (before applying clustering clean the data set with the EDA learned in the class)_
+
+**Python code:**
+
+**Importing libraries:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_code1.PNG)
+
+**Checking nulls:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_code2.PNG)
+
+**Output:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_output3.PNG)
+
+**Creating features and target:**
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_code3.PNG)
+
+**Elbow Method:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_code4.PNG)
+
+**Output:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_output1.PNG)
+
+**Performing PCA:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_code6.PNG)
+
+**Output of clustering:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_output2.PNG)
+
+**Before PCA result:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_output4.PNG)
+
+**After PCA score and result:**
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_1/Documentation/Program6_output5.PNG)
+
+
 
 
 
