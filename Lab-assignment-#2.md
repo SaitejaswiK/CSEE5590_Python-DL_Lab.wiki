@@ -84,6 +84,12 @@ Here are the results obtained:
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program1_output3.PNG)
 
+After changing the Hyper parameters:
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program1_output6.PNG)
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program1_output7.PNG)
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program1_output8.PNG)
+
 **Program 2:**
 
 _Implement Logistic Regression with any data set of your choice._
@@ -129,6 +135,12 @@ Here are the results of the above model.
 **Accuracy: **
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program2_output3.PNG)
+
+Results obtained after the change of Hyper parameters:
+
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program2_output6.PNG)
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program2_output7.PNG)
+![](https://github.com/SaitejaswiK/CSEE5590_Python-DL_Lab/blob/master/Lab_2/Documentation/Program2_output8.PNG)
 
 **Program 3:**
 
