@@ -225,3 +225,5 @@ Accuracy:
 **References:**
 
 [https://www.quora.com/Which-is-better-for-text-classification-CNN-or-RNN-Which-areas-of-NLP-do-they-better-suit-to](https://www.quora.com/Which-is-better-for-text-classification-CNN-or-RNN-Which-areas-of-NLP-do-they-better-suit-to)
+
+[Video](https://drive.google.com/open?id=1Rg-wjUz_FrUILjDMhn_tbP3s5neFm9yU)
