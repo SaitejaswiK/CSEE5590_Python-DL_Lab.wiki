@@ -1,6 +1,6 @@
 **Team #5**
 
-_Name: Saitejaswi Koppuravuri_
+_Name: Saitejaswi K_
 
 _Class ID: 16_
 
